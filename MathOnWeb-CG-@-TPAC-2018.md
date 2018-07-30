@@ -13,3 +13,4 @@ The CG has a meeting slot at [TPAC 2018](https://www.w3.org/2018/10/TPAC/) in Ly
 * Arno Gourdol
 * Volker Sorge
 * Charles LaPierre
+* Joanmarie Diggs 

@@ -12,8 +12,29 @@ PIN: ‪403 274 971#‬
 
 The A11Y Task Force meets **Every other Monday, 11am Eastern Time (beginning July 30, 2018)**
 
-We are using Google Meet:
+We are using Zoom
 
-https://meet.google.com/ift-mtcv-hmq
-‎(‪US‬) ‪+1 307-364-0814‬
-PIN: ‪558 329 141#‬
+To join from PC, Mac, Linux, iOS or Android: https://benetech.zoom.us/j/872934179
+
+Or iPhone one-tap :
+US: +16699006833,,872934179# or +16468769923,,872934179# 
+Or Telephone:
+Dial(for higher quality, dial a number based on your current location): 
+US: +1 669 900 6833 or +1 646 876 9923 or +1 877 853 5257 (Toll Free) or +1 855 880 1246 (Toll Free)
+Meeting ID: 872 934 179
+International numbers available: https://zoom.us/u/i2LL0KGb
+
+Or an H.323/SIP room system:
+H.323: 
+162.255.37.11 (US West)
+162.255.36.11 (US East)
+221.122.88.195 (China)
+115.114.131.7 (India)
+213.19.144.110 (EMEA)
+202.177.207.158 (Australia)
+209.9.211.110 (Hong Kong)
+64.211.144.160 (Brazil)
+69.174.57.160 (Canada)
+Meeting ID: 872 934 179
+
+SIP: 872934179@zoomcrc.com

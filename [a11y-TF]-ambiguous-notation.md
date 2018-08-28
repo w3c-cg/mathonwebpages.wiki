@@ -14,4 +14,6 @@ Fraction-like notation look similar to a vertically stacked fraction notation. T
 
 ### Logical deduction
 
+Some examples from [Wikipedia](https://en.wikipedia.org/wiki/Natural_deduction)
+
 ### 2-dimensional vector notation

@@ -6,8 +6,34 @@ Problem description: aligning complex inline content with the baseline of the te
 * other use cases
   * SVG icons with text https://blog.prototypr.io/align-svg-icons-to-text-and-say-goodbye-to-font-icons-d44b3d7b26b4
 * current solutions: tracking dimensions during conversion and setting `style="vertical-align:..."`
-* potential replacements:
+* potential approaches:
   * Under/over, sub+supscripts and fractions using nested flexbox. https://codepen.io/daniwiris/pen/JOqvpB
   * Under/over using nested inline-table https://codepen.io/pkra/pen/BYwBXB
 * CSS GitHub issue: https://github.com/w3c/csswg-drafts/issues/1339
 
+## Stretchy constructions 
+
+Problem description: stretchy constructions are tri
+* other use cases
+  * text layout
+* potential approaches
+  * Vertical stretchy construction in pure CSS (with webfonts).  https://codepen.io/pkra/pen/aLjGxZ
+  * Traditional vertical construction (switching between fonts/glyphs and stretchy construction) using element/container queries, CSS (with webfonts). https://codepen.io/pkra/pen/gvvagd
+  * Horizontal (single-element) stretchy brace using CSS radial gradients. https://codepen.io/lrenhrda/pen/hkLIe
+  * CSS borders (no webfonts)
+  * [Houdini]
+  * [variable fonts]
+
+## Enclosures
+
+## Roots
+
+
+## Larger questions
+
+* where does CSS WG draw the line? Where do we draw the line?
+  * do we just consider "you can do it" or "you can do it well/convenient/nicely"?
+    * what popular solution works, let's make it better.
+  * there's a question of accessibility for developers
+    * e.g., a textbook publisher. can we expect them to write or re-use a Houdini component?
+* Zoom-in problems, especially when stitching before::main::after

@@ -13,7 +13,7 @@ Problem description: aligning complex inline content with the baseline of the te
 
 ## Stretchy constructions 
 
-Problem description: stretchy constructions are tri
+Problem description: stretchy constructions are very difficult to do via CSS. 
 * other use cases
   * text layout
 * potential approaches
@@ -37,3 +37,8 @@ Problem description: stretchy constructions are tri
   * there's a question of accessibility for developers
     * e.g., a textbook publisher. can we expect them to write or re-use a Houdini component?
 * Zoom-in problems, especially when stitching before::main::after
+
+## other notes
+
+* italic correction
+* baseline alignment in sub/upscripts

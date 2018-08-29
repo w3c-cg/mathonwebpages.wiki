@@ -43,3 +43,10 @@ Problem description: stretchy constructions are very difficult to do via CSS.
 
 * italic correction
 * baseline alignment in sub/upscripts
+* dpvc's list
+  * Ability to align a stack of boxes on the baseline of any one of them.
+  * Ability to shift boxes horizontally from a centered position (similar to vertical-align, but for moving boxes from their natural horizontal position, with corresponding changes to the bounding box (unlike relative positioning, which doesn't change the bounding box).
+  * Ability to position the baseline of a box relative to the top/bottom of another (or at least the containing) box.
+  * Ability to make CSS selections based on vertical or horizontal size of a box (like media queries, but for arbitrary box, not just the window)
+  * Ability to make CSS selections based on text content of an element (e.g., to handle the operator dictionary defaults for <mo> elements).
+

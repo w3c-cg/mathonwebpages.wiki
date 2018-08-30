@@ -40,7 +40,12 @@ Total and partial derivatives can be written in several different notations. The
 Because the differential _d_ operator can be confused with a variable named _d_, the Unicode value U+2146 (ⅆ) might be used instead of _d_.
 
 ### Logical deduction
+Example: ![inference rule for A and B](https://wikimedia.org/api/rest_v1/media/math/render/svg/7433e4ee6d79116779ad25b401ccfc82ca7337aa)
 
-Some examples from [Wikipedia](https://en.wikipedia.org/wiki/Natural_deduction)
+More examples and an explanation of this notation: [Wikipedia](https://en.wikipedia.org/wiki/Natural_deduction)
 
 ### 2-dimensional vector notation
+
+Example: ![2 by 1 column vector](https://latex.codecogs.com/gif.latex?\begin{pmatrix}&space;x\\\\&space;y&space;\end{pmatrix})
+
+2 row vectors/2x1 matrices may use parens or brackets to surround the fraction like notation

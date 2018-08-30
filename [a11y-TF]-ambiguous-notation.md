@@ -17,6 +17,14 @@ The top and bottom can be any expression and can nest, but nesting is very rare.
 These typically are generated as either a fraction with a zero-width fraction line enclosed in parens that stretch or as a 2x1 table/ 2 column vector (enclosed in parens that stretch)
 
 ### Legendre symbol
+Example: ![legengdre symbol a over p -- fraction notation enclosed in parens](https://wikimedia.org/api/rest_v1/media/math/render/svg/c05e22ae34d0c7c2f60d3a02839b42a60b4ba28c)
+
+The denominator should be a prime, which means typically it is either a prime integer or a variable (possibly subscripted) that represents a prime. Potentially, it could be an expression, but that would be very rare.
+
+### Jacobi symbol
+Example: ![Jacobi symbol a over n defined in terms of Legendre symbols factorization of n](https://wikimedia.org/api/rest_v1/media/math/render/svg/c1e48012fdbbf29bbfee8086963aca393764e1b7)
+
+The example includes Legendre symbols on the right, which represents the prime factorization of _n_. Hence, knowing which is the Jacobi symbol and which is the Legendre symbol requires knowing with a number is prime and/or with a symbol represents a prime.
 
 ### derivative 
 

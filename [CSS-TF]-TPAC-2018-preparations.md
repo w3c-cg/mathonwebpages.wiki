@@ -8,7 +8,7 @@ Aligning complex inline content with the baseline of the text is currently diffi
 ### non-equation use cases
 
 * SVG icons with text https://blog.prototypr.io/align-svg-icons-to-text-and-say-goodbye-to-font-icons-d44b3d7b26b4
-* aligning an inline grid with the baseline at a particular row of the grid.
+* aligning an inline table/grid with the baseline at a particular row of the grid.
 
 ### current approaches 
 
@@ -26,7 +26,7 @@ Demos
 
 ### Problem description 
 
-Stretchy constructions (primarily of [brackets](https://en.wikipedia.org/wiki/Bracket)) are very difficult to do via CSS but a common typographic feature.
+Stretchy constructions (primarily of [brackets](https://en.wikipedia.org/wiki/Bracket)) are a common typographic feature but currently very difficult to do via CSS.
 
 ### other use cases
 

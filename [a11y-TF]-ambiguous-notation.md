@@ -28,7 +28,16 @@ Example: ![Jacobi symbol a over n defined in terms of Legendre symbols factoriza
 
 The example includes Legendre symbols on the right, which represents the prime factorization of _n_. Hence, knowing which is the Jacobi symbol and which is the Legendre symbol requires knowing with a number is prime and/or with a symbol represents a prime.
 
-### derivative 
+### derivative
+Examples:
+* ![dx by dy](https://latex.codecogs.com/gif.latex?\frac{d{y}}{d{x}}), 
+* ![d squared x by d y squared equals d by dy of d y by d x](https://wikimedia.org/api/rest_v1/media/math/render/svg/7282b638a49e7b5c53740dcbbc36a7e89128ba95),
+* ![partial y by partial x](https://latex.codecogs.com/gif.latex?\frac{\partial{y}}{\partial{x}}), 
+* ![i+j+k th partial with respect to x to the i, y to the j, z to the k followed by other notations for the same partial derivative](https://wikimedia.org/api/rest_v1/media/math/render/svg/99b9c3b030fa8e121ae3044b84871b529a052b3a)
+
+Total and partial derivatives can be written in several different notations. The Leibniz notation uses the fraction notation shown above. The function/variable being differentiated can be in the numerator or can appear after the fraction (second example). Higher order derivatives use superscripts on the 'd'/'∂' and on the variables of differentiation (second and fourth examples).
+
+Because the differential _d_ operator can be confused with a variable named _d_, the Unicode value U+2146 (ⅆ) might be used instead of _d_.
 
 ### Logical deduction
 

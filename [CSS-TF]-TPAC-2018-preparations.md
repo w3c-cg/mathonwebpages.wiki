@@ -1,28 +1,62 @@
 
 ## Baseline alignment
 
-Problem description: aligning complex inline content with the baseline of the text is currently difficult.
+### Problem description 
 
-* other use cases
-  * SVG icons with text https://blog.prototypr.io/align-svg-icons-to-text-and-say-goodbye-to-font-icons-d44b3d7b26b4
-* current solutions: tracking dimensions during conversion and setting `style="vertical-align:..."`
-* potential approaches:
-  * Under/over, sub+supscripts and fractions using nested flexbox. https://codepen.io/daniwiris/pen/JOqvpB
-  * Under/over using nested inline-table https://codepen.io/pkra/pen/BYwBXB
-* CSS GitHub issue: https://github.com/w3c/csswg-drafts/issues/1339
+Aligning complex inline content with the baseline of the text is currently difficult.
+
+### non-equation use cases
+
+* SVG icons with text https://blog.prototypr.io/align-svg-icons-to-text-and-say-goodbye-to-font-icons-d44b3d7b26b4
+* aligning an inline grid with the baseline at a particular row of the grid.
+
+### current approaches 
+
+The dominant solution is to track dimensions and set `style="vertical-align:..."`
+
+### potential simplifcations
+
+Demos
+
+* Under/over, sub+supscripts and fractions using nested flexbox. https://codepen.io/daniwiris/pen/JOqvpB
+* Under/over using nested inline-table https://codepen.io/pkra/pen/BYwBXB
+* CSS GitHub issue for align-at-child https://github.com/w3c/csswg-drafts/issues/1339
 
 ## Stretchy constructions 
 
-Problem description: stretchy constructions are very difficult to do via CSS. 
-* other use cases
-  * text layout
-* potential approaches
-  * Vertical stretchy construction in pure CSS (with webfonts).  https://codepen.io/pkra/pen/aLjGxZ
-  * Traditional vertical construction (switching between fonts/glyphs and stretchy construction) using element/container queries, CSS (with webfonts). https://codepen.io/pkra/pen/gvvagd
+### Problem description 
+
+Stretchy constructions (primarily of [brackets](https://en.wikipedia.org/wiki/Bracket)) are very difficult to do via CSS but a common typographic feature.
+
+### other use cases
+
+Cf. https://en.wikipedia.org/wiki/Bracket#Types_and_uses
+
+### current approaches
+
+The typical solution is to track dimensions and manually place boxes with individual glyphs or insert SVG elements with custom dimensions.
+
+### Drawbacks
+
+The boxes can easily misalign due to rounding errors, zoom, etc.
+
+### potential approaches
+
+* Vertical stretchy construction with only 2-3 parts (with webfonts).  https://codepen.io/pkra/pen/aLjGxZ
+* Traditional vertical construction (switching between fonts/glyphs and stretchy construction) using element/container queries, CSS (with webfonts). https://codepen.io/pkra/pen/gvvagd
+* CSS borders (no webfonts)
   * Horizontal (single-element) stretchy brace using CSS radial gradients. https://codepen.io/lrenhrda/pen/hkLIe
-  * CSS borders (no webfonts)
-  * [Houdini]
-  * [variable fonts]
+
+* unexplored ideas 
+  * Leveraging variable fonts
+  * Houdini custom paint
+
+### related problems
+
+A notable related difficulty: in traditional (print) layout, capable fonts will ship several glyphs of different sizes and only switch to a general stretchy construction when the dimension of the child container is too great for these glyphs. 
+
+Automating this kind of switch is not possible with CSS right now (without element queries). In particular, with such an approach the height and width of the stretchy construction will depend on the dimensions of the children.
+
 
 ## Enclosures
 

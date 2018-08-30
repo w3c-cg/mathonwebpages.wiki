@@ -21,6 +21,8 @@ Example: ![legengdre symbol a over p -- fraction notation enclosed in parens](ht
 
 The denominator should be a prime, which means typically it is either a prime integer or a variable (possibly subscripted) that represents a prime. Potentially, it could be an expression, but that would be very rare.
 
+Note that because the Legendre symbol is an expression, it can be raised to a power as shown in the Jacobi symbol example below.
+
 ### Jacobi symbol
 Example: ![Jacobi symbol a over n defined in terms of Legendre symbols factorization of n](https://wikimedia.org/api/rest_v1/media/math/render/svg/c1e48012fdbbf29bbfee8086963aca393764e1b7)
 

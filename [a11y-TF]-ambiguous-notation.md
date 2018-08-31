@@ -48,4 +48,4 @@ More examples and an explanation of this notation: [Wikipedia](https://en.wikipe
 
 Example: ![2 by 1 column vector](https://latex.codecogs.com/gif.latex?\begin{pmatrix}&space;x\\\\&space;y&space;\end{pmatrix})
 
-2 row vectors/2x1 matrices may use parens or brackets to surround the fraction like notation
+2 row vectors/2x1 matrices may use parens or brackets to surround the fraction like notation. As noted above, with parens, these are identical notation to the binomial notation.

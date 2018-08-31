@@ -16,6 +16,15 @@ Example:  ![continued fraction a_0 + fraction with numerator 1 and denominator a
 
 Technically, this is very similar to the meaning for a fraction but the diagonal ellipsis is what makes it technically not a regular fraction.
 
+There are a number of [alternative notations](https://en.wikipedia.org/wiki/Continued_fraction#Notations).
+For example Pringsheim:
+
+![Pringsheim](https://wikimedia.org/api/rest_v1/media/math/render/svg/518398c0270f8d0b562aadfc2bc7beda62583a9c)
+
+and Abramowitz and Stegun:
+
+![Abramowitz and Stegun](https://wikimedia.org/api/rest_v1/media/math/render/svg/c2fa656674ff6f5097f605fcff0ff67ab007984a)
+
 ### Binomial coefficient
 Example: ![binomial coef image of n choose k](https://latex.codecogs.com/gif.latex?\binom{n}{k})
 

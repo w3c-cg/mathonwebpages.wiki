@@ -1,15 +1,22 @@
 As per minutes to the TF meeting on 2018-08-28, the TF wants to gather examples of ambiguous notation.
 
-## fraction-like
+## Fraction-like notations
 
-Fraction-like notation look similar to a vertically stacked fraction notation. They are usually created in equation authoring systems using constructs based off of fraction. A typical example is MathML's `mfrac` element and TeX's `\over`
+Fraction-like notation look similar to a vertically stacked fraction notation. They are usually created in equation authoring systems using constructs based off of fraction. A typical example is MathML's `mfrac` element and TeX's `\over`, although tables might be used for stacking the elements in some of the notations shown.
 
-### fraction
+### Fraction
 Example: ![x + y over 2](https://latex.codecogs.com/gif.latex?\frac{x+y}{2})
 
 The numerator and denominator can be any expression and can nest.
 
-### binomial coefficient
+Note: fractions might be spoken in many different ways, particularly for numeric fractions such as ![one half](https://latex.codecogs.com/gif.latex?\frac{1}{2}). Another special case is rates, such as ![kilometers per second](https://latex.codecogs.com/gif.latex?\frac{\rm{km}}{\rm{s}}) ("kilometers per second").
+
+### Continued fraction
+Example:  ![continued fraction a_0 + fraction with numerator 1 and denominator a_1 + fraction ... till a_n in denominator](https://wikimedia.org/api/rest_v1/media/math/render/svg/247535cef4b9b94eabeb16908cf72436cd01d0c9)
+
+Technically, this is very similar to the meaning for a fraction but the diagonal ellipsis is what makes it technically not a regular fraction.
+
+### Binomial coefficient
 Example: ![binomial coef image of n choose k](https://latex.codecogs.com/gif.latex?\binom{n}{k})
 
 The top and bottom can be any expression and can nest, but nesting is very rare. Typically, they are relatively simple expressions.
@@ -28,7 +35,7 @@ Example: ![Jacobi symbol a over n defined in terms of Legendre symbols factoriza
 
 The example includes Legendre symbols on the right, which represents the prime factorization of _n_. Hence, knowing which is the Jacobi symbol and which is the Legendre symbol requires knowing with a number is prime and/or with a symbol represents a prime.
 
-### derivative
+### Derivative
 Examples:
 * ![dx by dy](https://latex.codecogs.com/gif.latex?\frac{d{y}}{d{x}}), 
 * ![d squared x by d y squared equals d by dy of d y by d x](https://wikimedia.org/api/rest_v1/media/math/render/svg/7282b638a49e7b5c53740dcbbc36a7e89128ba95),
@@ -44,7 +51,7 @@ Example: ![inference rule for A and B](https://wikimedia.org/api/rest_v1/media/m
 
 More examples and an explanation of this notation: [Wikipedia](https://en.wikipedia.org/wiki/Natural_deduction)
 
-### 2-dimensional vector notation
+### 2-Dimensional vector notation
 
 Example: ![2 by 1 column vector](https://latex.codecogs.com/gif.latex?\begin{pmatrix}&space;x\\\\&space;y&space;\end{pmatrix})
 

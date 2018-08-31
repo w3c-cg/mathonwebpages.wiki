@@ -60,9 +60,27 @@ Automating this kind of switch is not possible with CSS right now (without eleme
 
 ## Enclosures
 
+Equation layout often uses enclosures to style content.
+
+Examples:
+
+* (US) long division notation
+* actuarial sign ([wiki](https://en.wikipedia.org/wiki/Actuarial_notation))  
+* phase-or-angle 
+* radical/root
+* strike through lines (updiagonal, downdiagonal, vertical, horizontal)
+* strike through arrows (various kinds)
+* madruwb (Arabic factorial)
+
+TeX/LaTeX packages provide an infinite variation of such designs and MathML proivdes the menclose element alongside an (open-ended) list of attrbute names (including the above as well as various borders).
+
+Most of these are relatively easily realized using CSS, however aligning borders across (pseudo) elements causes issues, making these solutions brittle.
+
+A particular problem are diagonal strike through arrows and generally centering strike throughs.
 
 ## Roots
 
+While formally a special case of enclosures, roots are special in that they can also come with an additional index (cube root etc). This poses additional complications.
 
 ## Larger questions
 

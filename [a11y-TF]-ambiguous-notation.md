@@ -69,3 +69,12 @@ Example: ![2 by 1 column vector](https://latex.codecogs.com/gif.latex?\begin{pma
 ## Roots vs radical sign
 
 Authors usually do not differentiate between square roots, generic roots and the radical sign. Usually, they will use notation for square roots, e.g., check the notation used near "radical sign" at https://en.wikipedia.org/wiki/Nth_root.
+
+## Implicit operations
+
+Equational content often omits implict operations which are supposed to be derived from the context. While Unicode provides such tools as invisible times or invisible function operation, these are often missing in real life content.
+
+* multiplication
+  * e.g., ab + c vs id + c
+* function application
+  * e.g., (f+g)(x) vs (f+g)(h)

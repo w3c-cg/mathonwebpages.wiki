@@ -85,6 +85,12 @@ A particular problem are diagonal strike through arrows and generally centering 
 
 While formally a special case of enclosures, roots are special in that they can also come with an additional index (cube root etc). This poses additional complications.
 
+## Accents and decorators
+
+For example, arrow over a variable.
+
+Inherits the problems of the stretches with the addition that the symbol is close to the variable.
+
 ## Larger questions
 
 * where does CSS WG draw the line? Where do we draw the line?

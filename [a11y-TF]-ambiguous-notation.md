@@ -86,3 +86,8 @@ Even when dealing with variables some ambiguities exist:
 * Measure units can be easily confused by variables. km is kilometer or "k times m"
 * φ is the letter "phi" or the constant "Euler phi"
 * Multiple letter variables: _velocity_ is "velocity" or "v times e times t times o ..." This issue appears both in poorly written LaTeX or MathML.
+
+## Decimal numbers
+
+* 4,5 decimal point in French, Spanish and other Romanic cultures.
+* 4E10 scientific notation

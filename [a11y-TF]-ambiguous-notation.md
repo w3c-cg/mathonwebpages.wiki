@@ -63,8 +63,8 @@ More examples and an explanation of this notation: [Wikipedia](https://en.wikipe
 Example of a tree:
 ![Proof Tree](https://raw.githubusercontent.com/w3c/mathonwebpages/gh-pages/research/inference-rules.png)
 
-Generated with MathJax 3 from (legal!) MathML:
-[Proof Tree](https://raw.githubusercontent.com/w3c/mathonwebpages/gh-pages/research/inference-rules.html)
+Generated with MathJax 3 from [(legal!) MathML](https://raw.githubusercontent.com/w3c/mathonwebpages/gh-pages/research/inference-rules.mml):
+[Proof Tree](https://w3c.github.io/mathonwebpages/research/inference-rules.html)
 
 
 ### 2-Dimensional vector notation

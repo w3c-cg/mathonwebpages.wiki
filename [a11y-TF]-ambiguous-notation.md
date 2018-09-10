@@ -60,6 +60,12 @@ Example: ![inference rule for A and B](https://wikimedia.org/api/rest_v1/media/m
 
 More examples and an explanation of this notation: [Wikipedia](https://en.wikipedia.org/wiki/Natural_deduction)
 
+Example of a tree:
+![Proof Tree](https://raw.githubusercontent.com/w3c/mathonwebpages/gh-pages/research/inference-rules.png)
+
+
+
+
 ### 2-Dimensional vector notation
 
 Example: ![2 by 1 column vector](https://latex.codecogs.com/gif.latex?\begin{pmatrix}&space;x\\\\&space;y&space;\end{pmatrix})

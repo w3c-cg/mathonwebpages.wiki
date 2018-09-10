@@ -95,3 +95,4 @@ Even when dealing with variables some ambiguities exist:
 ## Inherently ambiguous notation
 
 * sin x^2 it is not well defined whether it is sin(x^2) or (sin x)^2
+* a∧b∨c it is not clear the order precedence. Usually ∧ has precedence over ∨, but not always.

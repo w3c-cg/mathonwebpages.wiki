@@ -78,6 +78,8 @@ Equational content often omits implict operations which are supposed to be deriv
   * e.g., ab + c vs id + c
 * function application
   * e.g., (f+g)(x) vs (f+g)(h)
+* mixed fractions
+  * 4(1/2), 4+1/2 vs 4·(1/2)
 
 ## Variables
 

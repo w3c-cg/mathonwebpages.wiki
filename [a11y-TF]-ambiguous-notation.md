@@ -92,7 +92,7 @@ Even when dealing with variables some ambiguities exist:
 * 4,5 decimal point in French, Spanish and other Romanic cultures.
 * 4E10 scientific notation
 
-## Inherently ambiguous notation
+## Precedence
 
 * sin x^2 it is not well defined whether it is sin(x^2) or (sin x)^2
 * a∧b∨c it is not clear the order precedence. Usually ∧ has precedence over ∨, but not always.

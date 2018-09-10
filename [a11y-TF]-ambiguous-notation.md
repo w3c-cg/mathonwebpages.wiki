@@ -78,3 +78,11 @@ Equational content often omits implict operations which are supposed to be deriv
   * e.g., ab + c vs id + c
 * function application
   * e.g., (f+g)(x) vs (f+g)(h)
+
+## Variables
+
+Measure units can be easily confused by variables.
+
+* km is kilometer or "k times m"
+* φ is the letter "phi" or the constant "Euler phi"
+* Multiple letter variables: _velocity_ is "velocity" or "v times e times t times o ..."

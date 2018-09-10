@@ -1,3 +1,6 @@
+## Center line alignment
+
+For example, align the minus sign with the fraction line.
 
 ## Baseline alignment
 

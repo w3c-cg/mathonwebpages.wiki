@@ -4,9 +4,7 @@ The CSS Task Force meets **Every other Monday, 3pm Eastern Time (beginning Febru
 
 We are using Google Meet:
 
-http://meet.google.com/voh-cfpd-bed
-‎(‪US‬) ‪+1 251-262-9528‬
-PIN: ‪403 274 971#‬
+https://meet.google.com/bwy-amcs-vtd
 
 ## A11Y Task Force
 

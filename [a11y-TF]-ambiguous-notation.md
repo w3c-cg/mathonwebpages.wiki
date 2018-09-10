@@ -81,8 +81,8 @@ Equational content often omits implict operations which are supposed to be deriv
 
 ## Variables
 
-Measure units can be easily confused by variables.
+Even when dealing with variables some ambiguities exist:
 
-* km is kilometer or "k times m"
+* Measure units can be easily confused by variables. km is kilometer or "k times m"
 * φ is the letter "phi" or the constant "Euler phi"
-* Multiple letter variables: _velocity_ is "velocity" or "v times e times t times o ..."
+* Multiple letter variables: _velocity_ is "velocity" or "v times e times t times o ..." This issue appears both in poorly written LaTeX or MathML.

@@ -1,6 +1,4 @@
-## Center line alignment
-
-For example, align the minus sign with the fraction line.
+> Note to editors: please add to the bottom until we re-organize.
 
 ## Baseline alignment
 
@@ -24,6 +22,8 @@ Demos
 * Under/over, sub+supscripts and fractions using nested flexbox. https://codepen.io/daniwiris/pen/JOqvpB
 * Under/over using nested inline-table https://codepen.io/pkra/pen/BYwBXB
 * CSS GitHub issue for align-at-child https://github.com/w3c/csswg-drafts/issues/1339
+
+CSS Inline Layout Module Level 3's `alignment-baseline: alphabetic` might be a path towards this feature, https://www.w3.org/TR/css-inline-3/#propdef-alignment-baseline (in the [draft of 2018-08-08](https://www.w3.org/TR/2018/WD-css-inline-3-20180808/#alignment-baseline-property)).
 
 ## Stretchy constructions 
 
@@ -110,4 +110,28 @@ Inherits the problems of the stretches with the addition that the symbol is clos
   * Ability to position the baseline of a box relative to the top/bottom of another (or at least the containing) box.
   * Ability to make CSS selections based on vertical or horizontal size of a box (like media queries, but for arbitrary box, not just the window)
   * Ability to make CSS selections based on text content of an element (e.g., to handle the operator dictionary defaults for <mo> elements).
+
+
+
+## Center-line alignment
+
+### Problem statement
+
+Center-line alignment is in some ways a more advanced case of baselinen alignment.
+
+Traditional (print) equation layout engines have a concept of a "math axis" or similar which provides important information for equation layout.
+
+The typical example is to ensure that a minus sign aligns with the fraction line or with the middle of an equality sign.
+
+### non-equation use cases
+
+As the name "math axis" suggests, this is fairly specific to equation layout.
+
+### current approaches 
+
+The dominant solution is to track dimensions and set `style="vertical-align:..."`; this is combined with webfonts that ensure glpyh and font metrics work out.
+
+### potential simplications
+
+CSS Inline Layout Module Level 3 has `alignment-baseline: mathematical` https://www.w3.org/TR/css-inline-3/#propdef-alignment-baseline (in the [draft of 2018-08-08](https://www.w3.org/TR/2018/WD-css-inline-3-20180808/#alignment-baseline-property)).
 

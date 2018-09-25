@@ -33,7 +33,10 @@ Stretchy constructions (primarily of [brackets](https://en.wikipedia.org/wiki/Br
 
 ### other use cases
 
-Cf. https://en.wikipedia.org/wiki/Bracket#Types_and_uses
+* https://en.wikipedia.org/wiki/Bracket#Types_and_uses
+* https://macrotypography.blogspot.com/2015/11/curly-braces.html
+* https://graphicdesign.stackexchange.com/questions/4819/whats-the-best-way-to-make-a-curly-brace-used-for-grouping-items-together
+* https://books.google.de/books?id=LFc3DQAAQBAJ&lpg=PA46&ots=vs7rJgfz16&dq=curly%20brace%20typography&pg=PA45#v=onepage&q&f=false
 
 ### current approaches
 

@@ -8,7 +8,7 @@ https://meet.google.com/bwy-amcs-vtd
 
 ## A11Y Task Force
 
-The A11Y Task Force meets **Every other Monday, 11am Eastern Time (beginning July 30, 2018)**
+The A11Y Task Force meets Every other Monday, 11am Eastern Time (beginning July 30, 2018). **Next meeting October 8th at 11am Easter Time, 17h CEST** 
 
 We are using Zoom
 

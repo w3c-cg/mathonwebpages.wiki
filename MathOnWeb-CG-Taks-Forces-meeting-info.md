@@ -1,6 +1,6 @@
 ## CSS Task Force
 
-The CSS Task Force meets **Every other Monday, 12pm Eastern Time (beginning February 26, 2018)**
+The CSS Task Force meets **Every other Monday, 12pm Eastern Time (beginning February 26, 2018). Next meeting October 8th at 12pm Eastern Time, 18h CEST ** 
 
 We are using Google Meet:
 

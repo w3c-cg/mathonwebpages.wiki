@@ -124,7 +124,7 @@ Center-line alignment is in some ways a more advanced case of baselinen alignmen
 
 Traditional (print) equation layout engines have a concept of a "math axis" or similar which provides important information for equation layout.
 
-The typical example is to ensure that a minus sign aligns with the fraction line or with the middle of an equality sign.
+The typical example is to ensure that a minus sign aligns with the fraction line or with the middle of an equality sign. Another example is the alignment of the minus sign or equal sign with the tip of a stretchy curly bracket (used in piece-wise functions).
 
 ### non-equation use cases
 

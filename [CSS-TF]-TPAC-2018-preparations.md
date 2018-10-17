@@ -78,7 +78,7 @@ Examples:
 * strike through arrows (various kinds)
 * madruwb (Arabic factorial)
 
-TeX/LaTeX packages provide an infinite variation of such designs and MathML proivdes the menclose element alongside an (open-ended) list of attrbute names (including the above as well as various borders).
+TeX/LaTeX packages provide an infinite variation of such designs and MathML provides the menclose element alongside an (open-ended) list of attribute names (including the above as well as various borders).
 
 Most of these are relatively easily realized using CSS, however aligning borders across (pseudo) elements causes issues, making these solutions brittle.
 
@@ -137,4 +137,23 @@ The dominant solution is to track dimensions and set `style="vertical-align:..."
 ### potential simplications
 
 CSS Inline Layout Module Level 3 has `alignment-baseline: mathematical` https://www.w3.org/TR/css-inline-3/#propdef-alignment-baseline (in the [draft of 2018-08-08](https://www.w3.org/TR/2018/WD-css-inline-3-20180808/#alignment-baseline-property)).
+
+# Suggested Introduction
+
+### Make it easier to author equations with CSS...
+While solutions exist today to represent equations using CSS and HTML, the complexity of the markup and styling necessary to represent even simple expressions make it extremely difficult to author such content without the support of complex libraries that rely on Javascript.
+
+### ... without using Javascript
+Furthermore, regardless of the complexity, it would be highly desirable to have solutions that would allow the expression of equations without requiring the use of Javascript. There are numerous environments where relying on Javascript for rendering is not a viable option, such as email clients or e-pub solutions.
+
+### ... and with improvements that are not only for math
+Therefore, we would like to suggest some improvements to CSS that would make it easier to express the most common constructs in equations and formulas, so that these could be expressed using a simple markup and styling and without using Javascript. In many cases those improvements would benefit not only the authoring of equations, but also some general purpose typographical layout constructs that are currently difficult to implement with CSS.
+
+## Criteria for solutions
+(this may be something the Math-CSS TF need to discuss and come to an agreement about)
+
+There is no universal agreement on what constitutes an acceptable solution to some of those issues. There are a couple of criteria that are viewed differently by members of the community:
+
+* **quality of the rendering** some community members feel that an acceptable solution should be able to provide a quality of the rendering that is comparable to what has been traditionally been possible to achieve with print. Others feel that a solution that offers a less than perfect solution is acceptable. For example, traditionally the appearance of stretchy fences have been tied to the font used, therefore, a high quality solution would accommodate this. Some members of the community argue that a solution that provide a fixed appearance for stretchy fences that would not depend on the font being used, would be acceptable.
+* **math fonts** OpenType defines some optional information that can be embedded in a font file and used to render more accurately equations (['MATH' table](https://docs.microsoft.com/en-us/typography/opentype/spec/math)). This information includes how to place mathematical superscript and subscript, stacked elements and how to composite glyphs for stretched fences. There are several fonts available with these additional tables ('math fonts') including Cambria Math from Microsoft used by Office to render equations, STIX, Neo Euler, Latin Modern and others. Some members of the community argue that these fonts are not sufficiently broadly deployed that they can be relied on to implement solutions.
 

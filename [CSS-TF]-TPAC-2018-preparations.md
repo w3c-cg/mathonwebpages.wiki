@@ -59,10 +59,11 @@ The boxes can easily misalign due to rounding errors, zoom, etc.
 Hard coded knowledge of the font being used is required.
 
 ####  Other approaches
+
 * Vertical stretchy construction with only 2-3 parts (with webfonts). https://codepen.io/pkra/pen/aLjGxZ
 * Traditional vertical construction (switching between fonts/glyphs and stretchy construction) using element/container queries, CSS (with webfonts). https://codepen.io/pkra/pen/gvvagd
 * CSS borders (no webfonts)
-* Horizontal (single-element) stretchy brace using CSS radial gradients. https://codepen.io/lrenhrda/pen/hkLIe
+  * Horizontal (single-element) stretchy brace using CSS radial gradients. https://codepen.io/lrenhrda/pen/hkLIe
 * unexplored ideas
   * Leveraging variable fonts
   * Houdini custom paint

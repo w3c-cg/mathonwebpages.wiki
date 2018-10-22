@@ -1,7 +1,7 @@
 A list of potential subjects for the ARIA+MathOnWeb meeting.
 
-* separate text and braille streams (in aria-live, in aria-label/alt, buttons)
-* braille input
+* separate text and Braille streams (in aria-live, in aria-label/alt, buttons) for specialized Braille formats
+* Braille input
 * custom tree structures via aria-own and their exploration
   * standard and custom tree walking (table, breadth first trees, depth-first trees)
 * around aria labels / overrides

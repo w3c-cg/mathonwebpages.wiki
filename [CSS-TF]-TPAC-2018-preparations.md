@@ -79,10 +79,14 @@ Automating this kind of switch is not possible with CSS right now (without eleme
 
 Aligning complex inline content with the baseline of the text is currently difficult.
 
+![image](https://user-images.githubusercontent.com/426686/47340486-ae2a8880-d69e-11e8-90ce-bf0863b15307.png)
+
 #### Non-equation use cases
 
 SVG icons with text https://blog.prototypr.io/align-svg-icons-to-text-and-say-goodbye-to-font-icons-d44b3d7b26b4
 aligning an inline table/grid with the baseline at a particular row of the grid.
+
+![image](https://user-images.githubusercontent.com/426686/47340496-b7b3f080-d69e-11e8-9f70-f00f7e0814eb.png)
 
 #### Current approaches
 
@@ -117,6 +121,8 @@ CSS Inline Layout Module Level 3 has alignment-baseline: mathematical https://ww
 
 ### Enclosures
 Equation layout uses enclosures to style content.
+
+![image](https://user-images.githubusercontent.com/426686/47340509-c26e8580-d69e-11e8-8f30-e1d3e5bb952a.png)
 
 #### Examples:
 

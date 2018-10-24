@@ -121,3 +121,9 @@ Even when dealing with variables some ambiguities exist:
 * a x b
 * a(b)
 * a &bull; b
+
+## numbers, in particular decimial markers
+
+Decimal markers vary greatly across the world, cf. https://en.wikipedia.org/wiki/Decimal_separator#Examples_of_use. Voicing numbers with decimal markers requires the context  (i.e., 10 million one hundred and seventeen).
+
+In some cases, it is not desired that AT users receive a simplified voicing of a number (e.g., in testing situations when learning number systems).

@@ -1,5 +1,8 @@
 As per minutes to the TF meeting on 2018-08-28, the TF wants to gather examples of ambiguous notation.
 
+> although a definition cannot be false it may be improper; and the impropriety may arise either from its inducing ambiguity or from its offending against received principles.
+> - Charles Babbage in [The Edinburgh Encyclopedia, Vol. 14, 1832](https://books.google.co.uk/books?id=kQ8bAQAAMAAJ&pg=PA527&lpg=PA527&dq=%22although+a+definition+cannot+be+false+it+may+be+improper%22&source=bl&ots=sUZWWIK67O&sig=MbfxfgGf2LrMYLEgg340SjW8t-Y&hl=en&sa=X&ved=2ahUKEwjx1pK0hqHdAhWCW8AKHfDDCR8Q6AEwAHoECAAQAQ#v=onepage&q=%22although%20a%20definition%20cannot%20be%20false%20it%20may%20be%20improper%22&f=false)
+
 ## Fraction-like notations
 
 Fraction-like notation look similar to a vertically stacked fraction notation. They are usually created in equation authoring systems using constructs based off of fraction. A typical example is MathML's `mfrac` element and TeX's `\over`, although tables might be used for stacking the elements in some of the notations shown.

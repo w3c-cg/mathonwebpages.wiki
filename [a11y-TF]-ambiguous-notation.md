@@ -36,7 +36,7 @@ The top and bottom can be any expression and can nest, but nesting is very rare.
 
 These typically are generated as either a fraction with a zero-width fraction line enclosed in parens that stretch or as a 2x1 table/ 2 column vector (enclosed in parens that stretch)
 
-Note that it appears that Euler denoted coefficients of a binomial with parenthesis and a fraction line, cf. [Babbage in Enc. Edinburgh, Vol 14](https://books.google.de/books?id=xlJXAAAAYAAJ&pg=PA527&q=binomial&f=false#v=snippet&q=binomial&f=false], i.e., like the Legendre Symbol.
+Note that it appears that Euler denoted coefficients of a binomial with parenthesis and a fraction line, cf. [Babbage in Enc. Edinburgh, Vol 14](https://books.google.de/books?id=xlJXAAAAYAAJ&pg=PA527&q=binomial&f=false#v=snippet&q=binomial&f=false), i.e., like the Legendre Symbol.
 
 ### Legendre symbol
 Example: ![legengdre symbol a over p -- fraction notation enclosed in parens](https://wikimedia.org/api/rest_v1/media/math/render/svg/c05e22ae34d0c7c2f60d3a02839b42a60b4ba28c)

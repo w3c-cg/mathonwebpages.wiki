@@ -109,7 +109,8 @@ Even when dealing with variables some ambiguities exist:
 
 ## Precedence
 
-* sin x^2 it is not well defined whether it is sin(x^2) or (sin x)^2
+* `sin x^2` it is not well defined whether it is `sin(x^2)` or `(sin x)^2`
+* `sin^{-1} x` is not well defined. It usually means `asin(x)` (arcsine, the inverse function) and is frequently confused with `(sin x)^{-1}` (the inverse of the value, not to be confused with the reciprocal function `csc x`, cosecant).
 * a∧b∨c it is not clear the order precedence. Usually ∧ has precedence over ∨, but not always.
 * Typically bracketing operators/fences have distinct open/close symbols, but `|` is an exception. That leads to ambiguities like `|a|b|c|` - is this `(|a|) b (|c|)` or `|a (|b|) c|`?
 * `|` also has issues with bra-ket notation: `<ϕ|Ψ>`, `<ϕ|`, `|Ψ>` in that `|` need to be a separator or fence.

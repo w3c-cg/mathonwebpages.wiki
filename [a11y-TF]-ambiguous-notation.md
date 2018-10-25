@@ -127,3 +127,9 @@ Even when dealing with variables some ambiguities exist:
 Decimal markers vary greatly across the world, cf. https://en.wikipedia.org/wiki/Decimal_separator#Examples_of_use. Voicing numbers with decimal markers requires the context  (i.e., 10 million one hundred and seventeen).
 
 In some cases, it is not desired that AT users receive a simplified voicing of a number (e.g., in testing situations when learning number systems).
+
+## custom characters / glyphs
+
+Equation layout can include custom characters that do not have a corresponding Unicode point; they can be represented as PUA codepoints in a custom font (cf. Wiley Chemistry fonts, St Mary Rd fonts), as an image (e.g., knots) or as a layout "hack" (e.g., `\raise{2pt}{\rlap{\scriptstyle\nabla}}\nabla` to create a faux blackboard bold nabla).
+
+Such characters have no obvious meaning.

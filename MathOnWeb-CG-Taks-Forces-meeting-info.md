@@ -1,3 +1,6 @@
+The chairs maintain a google calendar for the CG, [webversion](https://calendar.google.com/calendar/embed?src=krautzource.com_5tmqg7si1fgeo1j4itr9nf1flo%40group.calendar.google.com&ctz=Europe%2FBerlin), [subscribe link](https://calendar.google.com/calendar/b/1?cid=a3JhdXR6b3VyY2UuY29tXzV0bXFnN3NpMWZnZW8xajRpdHI5bmYxZmxvQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20)
+
+
 ## CSS Task Force
 
 The CSS Task Force meets Every other Monday, 12pm Eastern Time (beginning February 26, 2018). **Next meeting on Monday 5 November 2018 at 12pm Eastern Time (18h CEST)** 

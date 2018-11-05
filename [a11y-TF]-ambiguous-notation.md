@@ -122,9 +122,13 @@ Even when dealing with variables some ambiguities exist:
 * a(b)
 * a &bull; b
 
-## less / greater 
+## less / greater signs and relationships
 
-* ≪ and ≫ [from an asciimath discussion](https://github.com/asciimath/asciimathml/issues/96).
+Various fields will interpret less and greater relationships differently. Some examples:
+
+* ≪ and ≫ commonly means much-less/greater-than but it can also refer to big-O notation [cf. this asciimath discussion](https://github.com/asciimath/asciimathml/issues/96).
+* related: programming code re-purposes (combinations of) less/greater signs which can lead to confusion, cf. https://en.wikipedia.org/wiki/Less-than_sign, https://en.wikipedia.org/wiki/Greater-than_sign
+  * yet different: there are fonts (e.g., [fira code](https://github.com/tonsky/FiraCode)) that include "programming ligatures" which replace e.g. `=>` with a glyph for a suitable arrow.
 
 ## numbers, in particular decimial markers
 

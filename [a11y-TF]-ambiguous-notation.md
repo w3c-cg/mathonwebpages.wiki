@@ -20,14 +20,6 @@ Example:  ![continued fraction a_0 + fraction with numerator 1 and denominator a
 
 Technically, this is very similar to the meaning for a fraction but the diagonal ellipsis is what makes it technically not a regular fraction.
 
-There are a number of [alternative notations](https://en.wikipedia.org/wiki/Continued_fraction#Notations).
-For example Pringsheim:
-
-![Pringsheim](https://wikimedia.org/api/rest_v1/media/math/render/svg/518398c0270f8d0b562aadfc2bc7beda62583a9c)
-
-and Abramowitz and Stegun:
-
-![Abramowitz and Stegun](https://wikimedia.org/api/rest_v1/media/math/render/svg/c2fa656674ff6f5097f605fcff0ff67ab007984a)
 
 ### Binomial coefficient
 Example: ![binomial coef image of n choose k](https://latex.codecogs.com/gif.latex?\binom{n}{k})
@@ -60,18 +52,6 @@ Examples:
 Total and partial derivatives can be written in several different notations. The Leibniz notation uses the fraction notation shown above. The function/variable being differentiated can be in the numerator or can appear after the fraction (second example). Higher order derivatives use superscripts on the 'd'/'∂' and on the variables of differentiation (second and fourth examples).
 
 Because the differential _d_ operator can be confused with a variable named _d_, the Unicode value U+2146 (ⅆ) might be used instead of _d_.
-
-### Logical deduction
-Example: ![inference rule for A and B](https://wikimedia.org/api/rest_v1/media/math/render/svg/7433e4ee6d79116779ad25b401ccfc82ca7337aa)
-
-More examples and an explanation of this notation: [Wikipedia](https://en.wikipedia.org/wiki/Natural_deduction)
-
-Example of a tree:
-![Proof Tree](https://raw.githubusercontent.com/w3c/mathonwebpages/gh-pages/research/inference-rules.png)
-
-Generated with MathJax 3 from [(legal!) MathML](https://raw.githubusercontent.com/w3c/mathonwebpages/gh-pages/research/inference-rules.mml):
-[Proof Tree](https://w3c.github.io/mathonwebpages/research/inference-rules.html)
-
 
 ### 2-Dimensional vector notation
 

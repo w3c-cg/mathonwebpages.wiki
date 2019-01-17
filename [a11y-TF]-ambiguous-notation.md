@@ -16,9 +16,12 @@ The numerator and denominator can be any expression and can nest.
 Note: fractions might be spoken in many different ways, particularly for numeric fractions such as ![one half](https://latex.codecogs.com/gif.latex?\frac{1}{2}). Another special case is rates, such as ![kilometers per second](https://latex.codecogs.com/gif.latex?\frac{\rm{km}}{\rm{s}}) ("kilometers per second").
 
 ### Continued fraction
+
 Example:  ![continued fraction a_0 + fraction with numerator 1 and denominator a_1 + fraction ... till a_n in denominator](https://wikimedia.org/api/rest_v1/media/math/render/svg/247535cef4b9b94eabeb16908cf72436cd01d0c9)
 
 Technically, this is very similar to the meaning for a fraction but the diagonal ellipsis is what makes it technically not a regular fraction.
+
+There are a number of alternative notations as well.
 
 
 ### Binomial coefficient
@@ -58,6 +61,12 @@ Because the differential _d_ operator can be confused with a variable named _d_,
 Example: ![2 by 1 column vector](https://latex.codecogs.com/gif.latex?\begin{pmatrix}&space;x\\\\&space;y&space;\end{pmatrix})
 
 2 row vectors/2x1 matrices may use parens or brackets to surround the fraction like notation. As noted above, with parens, these are identical notation to the binomial notation.
+
+### Logical deduction
+
+Example: ![inference rule for A and B](https://wikimedia.org/api/rest_v1/media/math/render/svg/7433e4ee6d79116779ad25b401ccfc82ca7337aa)
+
+More examples and an explanation of this notation: [Wikipedia](https://en.wikipedia.org/wiki/Natural_deduction)
 
 ## Roots vs radical sign
 

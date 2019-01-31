@@ -130,3 +130,22 @@ In some cases, it is not desired that AT users receive a simplified voicing of a
 Equation layout can include custom characters that do not have a corresponding Unicode point; they can be represented as PUA codepoints in a custom font (cf. Wiley Chemistry fonts, St Mary Rd fonts), as an image (e.g., knots cf mglyph examples in MathML) or as a layout "hack" (e.g., `\raise{2pt}{\rlap{\scriptstyle\nabla}}\nabla` to create a faux blackboard bold nabla [found in a published paper]).
 
 Such characters have no obvious meaning.
+
+## vertical bars
+
+Equation layout will often use vertical bars to denote a variety of concepts. 
+
+* absolute value 
+* norm 
+* determinant
+* calculation of definite integrals
+* BraKet notation
+
+Pairs of vertical bars are predominantly used to describe absolute values as well as generalized concepts such as magnitude, distance and norms.
+
+
+Commonly used heuristics will often be used on pairs of vertical bars. While these cases often work individually they quicky fail when combining them, e.g., see this equation from the [Wikipedia entry for the Determinant](https://en.wikipedia.org/wiki/Determinant):
+
+![https://wikimedia.org/api/rest_v1/media/math/render/svg/5b2e40d390e1d26039aabee44c7d1d86c8755232]
+
+where heuristics usually guess the left-hand side of the equation to be an absolute value whereas other sides are guessed to be determinants.

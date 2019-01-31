@@ -146,6 +146,6 @@ Pairs of vertical bars are predominantly used to describe absolute values as wel
 
 Commonly used heuristics will often be used on pairs of vertical bars. While these cases often work individually they quicky fail when combining them, e.g., see this equation from the [Wikipedia entry for the Determinant](https://en.wikipedia.org/wiki/Determinant):
 
-![https://wikimedia.org/api/rest_v1/media/math/render/svg/5b2e40d390e1d26039aabee44c7d1d86c8755232]
+![](https://wikimedia.org/api/rest_v1/media/math/render/svg/5b2e40d390e1d26039aabee44c7d1d86c8755232)
 
 where heuristics usually guess the left-hand side of the equation to be an absolute value whereas other sides are guessed to be determinants.

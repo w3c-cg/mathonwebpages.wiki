@@ -149,3 +149,9 @@ Commonly used heuristics will often be used on pairs of vertical bars. While the
 ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/5b2e40d390e1d26039aabee44c7d1d86c8755232)
 
 where heuristics usually guess the left-hand side of the equation to be an absolute value whereas the middle part is guessed to be a determinant.
+
+
+## Literature
+
+* [A history of mathematical notations, Florian Cajori](http://read.somethingorotherwhatever.com/entry/CajoriNotations)
+* [The Edinburgh Encyclopedia, Vol. 14](https://books.google.de/books?id=xlJXAAAAYAAJ&pg=PA527&q=binomial&f=false#v=snippet&q=binomial&f=false)
